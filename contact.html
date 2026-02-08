@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="contactPageTitle">Kontakt | MlaDev</title>
+    <meta name="description" content="Kontaktirajte me za besplatnu konsultaciju o vašem web projektu.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">MlaDev</a>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" data-lang="navHome">Početna</a></li>
+                <li><a href="about.html" data-lang="navAbout">O Meni</a></li>
+                <li><a href="services.html" data-lang="navServices">Usluge</a></li>
+                <li><a href="portfolio.html" data-lang="navPortfolio">Portfolio</a></li>
+                <li><a href="contact.html" data-lang="navContact" class="btn-nav">Kontakt</a></li>
+                <li>
+                    <button class="lang-switch" id="langSwitch">
+                        <span class="lang-option active" data-lang-code="sr">SR</span>
+                        <span class="lang-divider">|</span>
+                        <span class="lang-option" data-lang-code="en">EN</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-lang="contactHeroTitle">Hajde da Razgovaramo</h1>
+            <p data-lang="contactHeroSubtitle">Besplatna konsultacija. Bez obaveza. Odgovor u roku od 24h.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2 data-lang="contactFormTitle">Pošaljite Mi Poruku</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" data-lang="formName">Vaše Ime *</label>
+                            <input type="text" id="name" name="name" required data-lang="formNamePlaceholder" placeholder="Marko Marković">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-lang="formEmail">Email Adresa *</label>
+                            <input type="email" id="email" name="email" required data-lang="formEmailPlaceholder" placeholder="marko@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" data-lang="formPhone">Broj Telefona</label>
+                            <input type="tel" id="phone" name="phone" data-lang="formPhonePlaceholder" placeholder="+381 60 123 4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service" data-lang="formService">Zainteresovana Usluga</label>
+                            <select id="service" name="service">
+                                <option value="" data-lang="formSelectOption">Izaberite uslugu...</option>
+                                <option value="business-website" data-lang="formOptionBusiness">Poslovni Web Sajt</option>
+                                <option value="ecommerce" data-lang="formOptionECommerce">E-Commerce Prodavnica</option>
+                                <option value="redesign" data-lang="formOptionRedesign">Redizajn Web Sajta</option>
+                                <option value="custom" data-lang="formOptionCustom">Prilagođena Web Aplikacija</option>
+                                <option value="maintenance" data-lang="formOptionMaintenance">Održavanje Web Sajta</option>
+                                <option value="other" data-lang="formOptionOther">Ostalo</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget" data-lang="formBudget">Opseg Budžeta</label>
+                            <select id="budget" name="budget">
+                                <option value="" data-lang="formBudgetOption">Izaberite opseg budžeta...</option>
+                                <option value="small" data-lang="formBudget1">< €1,000</option>
+                                <option value="medium" data-lang="formBudget2">€1,000 - €5,000</option>
+                                <option value="large" data-lang="formBudget3">€5,000 - €10,000</option>
+                                <option value="enterprise" data-lang="formBudget4">€10,000+</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" data-lang="formMessage">Detalji Projekta *</label>
+                            <textarea id="message" name="message" rows="6" required data-lang="formMessagePlaceholder" placeholder="Ispričajte mi o vašem projektu, ciljevima, vremenskom roku i bilo kojim specifičnim zahtevima..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full" data-lang="formSubmit">Pošalji Poruku</button>
+                        <p class="form-note" data-lang="formNote">* Obavezna polja. Vaši podaci su sigurni i neće biti deljeni.</p>
+                        <div class="form-success" id="formSuccess">
+                            <div class="success-icon">✓</div>
+                            <h3 data-lang="formSuccessTitle">Poruka Uspešno Poslata!</h3>
+                            <p data-lang="formSuccessText">Hvala vam na interesovanju. Odgovoriću vam u najkraćem mogućem roku.</p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <h3 data-lang="contactGetInTouch">Stupite u Kontakt</h3>
+                        <p data-lang="contactGetInTouchText">Uvek sam uzbuđen kad razgovaram o novim projektima i prilikama. Slobodno me kontaktirajte preko bilo kog od sledećih kanala:</p>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:info@mladev.com">info@mladev.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4 data-lang="contactPhone">Telefon</h4>
+                                <a href="tel:+381123456789">+381 12 345 6789</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">💬</div>
+                            <div>
+                                <h4 data-lang="contactResponse">Vreme Odgovora</h4>
+                                <p data-lang="contactResponseTime">U roku od 24 sata</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3 data-lang="contactWhatNext">Šta Se Dešava Dalje?</h3>
+                        <ol class="process-list">
+                            <li data-lang="contactStep1"><strong>Pregledaću vašu poruku</strong> i odgovoriti vam u roku od 24 sata</li>
+                            <li data-lang="contactStep2"><strong>Zakažićemo konsultaciju</strong> da razgovaramo o vašem projektu detaljno</li>
+                            <li data-lang="contactStep3"><strong>Dobićete detaljnu ponudu</strong> sa vremenskim rokom i cenama</li>
+                            <li data-lang="contactStep4"><strong>Ako se dobro uklapamo</strong>, počećemo sa vašim projektom!</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title" data-lang="faqTitle">Često Postavljana Pitanja</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3 data-lang="faq1Q">Koliko treba vremena da se izgradi web sajt?</h3>
+                    <p data-lang="faq1A">Vremenski rokovi variraju na osnovu složenosti projekta. Jednostavan poslovni web sajt obično traje 2-3 nedelje, dok složeniji projekti kao e-commerce sajtovi mogu trajati 4-8 nedelja. Daću vam detaljan vremenski rok u ponudi za projekat.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 data-lang="faq2Q">Da li nudite hosting i registraciju domena?</h3>
+                    <p data-lang="faq2A">Iako ne pružam direktno hosting, mogu vas voditi kroz odabir pravog provajdera hostinga i upravljati kompletnim podešavanjem. Preporučiću pouzdane opcije koje odgovaraju vašem budžetu i potrebama.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 data-lang="faq3Q">Mogu li sam da ažuriram web sajt nakon što je izgrađen?</h3>
+                    <p data-lang="faq3A">Apsolutno! Gradim web sajtove sa user-friendly upravljanjem sadržajem na umu. Pružiću obuku i dokumentaciju kako biste mogli lako ažurirati tekst, slike i drugi sadržaj. Za složenije izmene, dostupna je stalna podrška.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 data-lang="faq4Q">Šta ako mi trebaju izmene nakon što sajt bude uživo?</h3>
+                    <p data-lang="faq4A">Svi projekti uključuju period post-launch podrške za manje prilagođavanja. Za stalna ažuriranja i održavanje, nudim fleksibilne pakete podrške prilagođene vašim potrebama.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 data-lang="faq5Q">Da li pružate SEO usluge?</h3>
+                    <p data-lang="faq5A">Da! Svi web sajtovi koje gradim uključuju osnovnu SEO optimizaciju (meta tagove, čist kod, brze brzine učitavanja). Za naprednije SEO strategije i stalnu optimizaciju, nudim dodatne usluge.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 data-lang="faq6Q">Koje načine plaćanja prihvatate?</h3>
+                    <p data-lang="faq6A">Prihvatam bankarske transfere, PayPal i glavne kreditne kartice. Projekti se obično dele na delove sa plaćanjima koja dospevaju u ključnim fazama (npr. 50% unapred, 50% po završetku).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MlaDev</h3>
+                    <p data-lang="footerTagline">Profesionalne web usluge za vaš uspeh</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-lang="footerQuickLinks">Brzi Linkovi</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-lang="navHome">Početna</a></li>
+                        <li><a href="about.html" data-lang="navAbout">O Meni</a></li>
+                        <li><a href="services.html" data-lang="navServices">Usluge</a></li>
+                        <li><a href="portfolio.html" data-lang="navPortfolio">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-lang="footerContact">Kontakt</h4>
+                    <ul class="footer-contact">
+                        <li>Email: info@mladev.com</li>
+                        <li>Tel: +381 12 345 6789</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> MlaDev. <span data-lang="footerRights">Sva prava zadržana.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
